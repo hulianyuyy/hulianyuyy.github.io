@@ -46,7 +46,7 @@ Lianyu Hu is a Research Fellow at the College of Computing and Data Science of N
 - **Lianyu Hu**, Fanhua Shang, Liang Wan, Wei Feng. [LightVLM: Acceleraing Large Multimodal Models with Pyramid Token Merging and KV Cache Compression](https://arxiv.org/pdf/2509.00419). 2025.09. 
 
 ## 📖 Accepted Publications
-### 📖 2026
+### 📕 2026
 - Jiayao Tan, Zheng Lu, **Lianyu Hu<sup>$\dagger$</sup>**, Fuyuan Hu, Wei Feng, Liang Wan. CIRCE: Counterfactually Informed Reliable Component Evidence for Continual Phrase-to-Patch Alignment. **<i>ICLR 2027</i>**.
 - Wenyuan Wang, **Lianyu Hu<sup>$\dagger$</sup>**, Hao Wang, Yang Liu. [PhysMRV: Physical Memory Retrieval and Verification for Physics Plausibility Reasoning](https://arxiv.org/pdf/2607.10190). **<i>ICLR 2027</i>**.
 - Kailin Lyu ,Kangyi Wu, Pengna Li, Wenxuan Song, ..., Ce Hao<sup>$\dagger$</sup>, **Lianyu Hu<sup>$\dagger$</sup>**, Dongrui Liu, Chuang Zhu, Yonggang Qi, Xingjun Ma, Hao Chen, Qing Guo, Weinan Zhang, Qi Li, Shanghang Zhang, Zhigang Zeng, Chunhua Shen, Yu-Gang Jiang, Tieniu Tan, Yang Liu. [From Instruction Following to Cognitive Navigation: A Survey on the Evolution of Vision-and-Language Navigation](https://www.preprints.org/manuscript/202606.2231). **<i>Machine Intelligence Research (MIR), 2026</i>**.
@@ -59,7 +59,7 @@ Lianyu Hu is a Research Fellow at the College of Computing and Data Science of N
   
 - **Lianyu Hu**, Liqing Gao, Fanhua Shang, Liang Wan, Wei Feng. [iLLaVA: An Image is Worth Fewer Than 1/3 Input Tokens in Large Multimodal Models](https://arxiv.org/pdf/2412.06263), **<i>ICLR 2026</i>**. [[code](https://github.com/hulianyuyy/iLLaVA)].
 
-### 📖 2025 and Before
+### 📕 2025 and Before
 - Tongkai Shi, **Lianyu Hu<sup>$\dagger$</sup>**, Fanhua Shang, Liqing Gao, Wei Feng. [GReg: Geometry-Aware Region Refinement for Sign Language Video Generation](https://openaccess.thecvf.com/content/ICCV2025/papers/Shi_GReg_Geometry-Aware_Region_Refinement_for_Sign_Language_Video_Generation_ICCV_2025_paper.pdf). **<i>ICCV 2025</i>**.
 
 - **Lianyu Hu**, Tongkai Shi, Wei Feng, Fanhua Shang, Liang Wan. [Deep Correlated Prompting for Visual Recognition with Missing Modalities](https://arxiv.org/abs/2410.06558). **<i>NeurIPS 2024</i>**. [[code](https://github.com/hulianyuyy/Deep_Correlated_Prompting)].
